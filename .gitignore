@@ -1,0 +1,42 @@
+# WordPress core
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/index.php
+/xmlrpc.php
+/license.txt
+/readme.html
+
+# WordPress configuration
+/wp-config.php
+/wp-config-local.php
+
+# WordPress uploads
+/wp-content/uploads/
+
+# WordPress generated/cache files
+/wp-content/cache/
+/wp-content/upgrade/
+/wp-content/backups/
+
+# Dependencies
+/node_modules/
+/vendor/
+
+# Environment files
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Local development
+local-xdebuginfo.php
+
+# Server configuration
+/.htaccess
+
+# Default WordPress themes
+/wp-content/themes/twentytwentythree/
+/wp-content/themes/twentytwentyfour/
+/wp-content/themes/twentytwentyfive/
