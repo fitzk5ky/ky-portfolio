@@ -145,12 +145,32 @@
 				{
 					"slug": "display",
 					"name": "Display",
-					"fontFamily": "Anton, Impact, sans-serif"
+					"fontFamily": "Anton, Impact, sans-serif",
+					"fontFace": [
+			{
+				"fontFamily": "Anton",
+				"fontStyle": "normal",
+				"fontWeight": "400",
+				"src": [
+					"file:./assets/fonts/Anton-Regular.woff2"
+				]
+			}
+		]
 				},
 				{
 					"slug": "body",
 					"name": "Body",
-					"fontFamily": "Inter, Arial, sans-serif"
+					"fontFamily": "Inter, Arial, sans-serif",
+					"fontFace": [
+			{
+				"fontFamily": "Inter",
+				"fontStyle": "normal",
+				"fontWeight": "100 900",
+				"src": [
+					"file:./assets/fonts/InterVariable.woff2"
+				]
+			}
+		]
 				}
 			]
 		}
