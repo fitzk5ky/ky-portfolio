@@ -1,17 +1,79 @@
 <!-- wp:template-part {"slug":"header","tagName":"header"} /-->
 
-<!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} -->
-<main class="wp-block-group">
+<!-- wp:group {"tagName":"main","className":"hero","layout":{"type":"constrained"}} -->
+<main class="wp-block-group hero">
 
-	<!-- wp:heading {"level":1} -->
-	<h1 class="wp-block-heading">Ky Fitzgerald</h1>
-	<!-- /wp:heading -->
+    <!-- wp:paragraph {"className":"hero-status"} -->
+    <p class="hero-status">
+        <span class="hero-status-symbol">⎇</span> experimenting
+    </p>
+    <!-- /wp:paragraph -->
 
-	<!-- wp:paragraph -->
-	<p>Web developer. Designer. Creative.</p>
-	<!-- /wp:paragraph -->
+    <!-- wp:heading {"level":1,"className":"hero-title"} -->
+    <h1 class="wp-block-heading hero-title">
+        I BUILD<br>
+        WEBSITES AND<br>
+        DIGITAL EXPERIENCES.
+    </h1>
+    <!-- /wp:heading -->
+
+    <!-- wp:paragraph {"className":"hero-description"} -->
+    <p class="hero-description">
+        WordPress developer, designer &amp; creative.
+    </p>
+    <!-- /wp:paragraph -->
+
+    <!-- wp:paragraph {"className":"hero-scroll"} -->
+    <p class="hero-scroll">Scroll ↓</p>
+    <!-- /wp:paragraph -->
 
 </main>
 <!-- /wp:group -->
 
-<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->
+<!-- wp:group {"tagName":"section","anchor":"work","className":"selected-work","layout":{"type":"constrained"}} -->
+<section id="work" class="wp-block-group selected-work">
+
+    <!-- wp:paragraph {"className":"section-label"} -->
+    <p class="section-label">Selected Work</p>
+    <!-- /wp:paragraph -->
+
+    <!-- wp:group {"className":"project project-ycop","layout":{"type":"constrained"}} -->
+    <div class="wp-block-group project project-ycop">
+
+        <!-- wp:paragraph {"className":"project-number"} -->
+        <p class="project-number">01</p>
+        <!-- /wp:paragraph -->
+
+        <!-- wp:heading {"level":2,"className":"project-title"} -->
+        <h2 class="wp-block-heading project-title">YCOP</h2>
+        <!-- /wp:heading -->
+
+        <!-- wp:paragraph {"className":"project-meta"} -->
+        <p class="project-meta">WordPress / Website</p>
+        <!-- /wp:paragraph -->
+
+        <!-- wp:paragraph {"className":"project-description"} -->
+        <p class="project-description">
+            A WordPress website built to create a clear, engaging digital experience.
+        </p>
+        <!-- /wp:paragraph -->
+
+        <!-- wp:paragraph {"className":"project-link"} -->
+        <p class="project-link">
+            <a href="#">View Project <span aria-hidden="true">↗</span></a>
+        </p>
+        <!-- /wp:paragraph -->
+
+        <!-- wp:group {"className":"project-image-placeholder","layout":{"type":"constrained"}} -->
+        <div class="wp-block-group project-image-placeholder">
+            <!-- wp:paragraph -->
+            <p>YCOP PROJECT IMAGE</p>
+            <!-- /wp:paragraph -->
+        </div>
+        <!-- /wp:group -->
+
+    </div>
+    <!-- /wp:group -->
+
+</section>
+<!-- /wp:group -->

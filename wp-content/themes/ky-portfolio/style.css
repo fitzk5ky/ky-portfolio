@@ -5,3 +5,181 @@ Author: Ky Fitzgerald
 Description: Custom block theme for Ky's portfolio website.
 Version: 1.0.0
 */
+
+/* Site Header */
+
+.site-header {
+    font-size:  1.125rem;
+    left: 0;
+    padding: 1.5rem 3rem;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+.site-header .wp-block-site-title {
+    margin: 0;
+}
+
+.site-header .wp-block-site-title a {
+    color: var(--wp--preset--color--ink);
+    font-family: var(--wp--preset--font-family--display);
+    font-size: 1.25rem;
+    line-height: 1;
+    letter-spacing: 0.01em;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.site-header .wp-block-navigation {
+    font-family: var(--wp--preset--font-family--body);
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.site-header .wp-block-navigation-item__content {
+    color: var(--wp--preset--color--ink);
+    text-decoration: none;
+    transition: color 180ms ease;
+}
+
+.site-header .wp-block-navigation-item__content:hover {
+    color: var(--wp--preset--color--oxide);
+}
+
+/* Hero */
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100svh;
+    padding: 9rem 3rem 3rem;
+}
+
+.hero-status {
+    font-family: var(--wp--preset--font-family--body);
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    margin: 0;
+    text-transform: lowercase;
+}
+
+.hero-status-symbol {
+    color: var(--wp--preset--color--oxide);
+    margin-right: 0.4rem;
+}
+
+.hero-title {
+    font-family: var(--wp--preset--font-family--display);
+    font-size: clamp(4rem, 9vw, 9rem);
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    line-height: 0.88;
+    margin: auto 0;
+    max-width: 1100px;
+}
+
+.hero-description {
+    font-family: var(--wp--preset--font-family--body);
+    font-size: 1.125rem;
+    line-height: 1.4;
+    margin: 0;
+    max-width: 28rem;
+}
+
+.hero-scroll {
+    align-self: flex-end;
+    font-family: var(--wp--preset--font-family--body);
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+/* Selected Work */
+
+.selected-work {
+    padding: 10rem 3rem;
+}
+
+.section-label {
+    font-family: var(--wp--preset--font-family--body);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    margin: 0 0 6rem;
+    text-transform: uppercase;
+}
+
+.project {
+    position: relative;
+}
+
+.project-number {
+    font-family: var(--wp--preset--font-family--body);
+    font-size: 0.875rem;
+    margin: 0 0 1rem;
+}
+
+.project-title {
+    font-family: var(--wp--preset--font-family--display);
+    font-size: clamp(3.5rem, 5vw, 5.5rem);
+    font-weight: 400;
+    line-height: 0.9;
+    letter-spacing: -0.01em;
+    margin: 0;
+}
+
+.project-meta {
+    font-family: var(--wp--preset--font-family--body);
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin: 1.5rem 0 0;
+}
+
+.project-description {
+    font-family: var(--wp--preset--font-family--body);
+    font-size: 1.125rem;
+    line-height: 1.5;
+    margin: 2rem 0 0;
+}
+
+.project-link {
+    margin: 2rem 0 5rem;
+}
+
+.project-link a {
+    color: var(--wp--preset--color--ink);
+    font-family: var(--wp--preset--font-family--body);
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+.project-link a:hover {
+    color: var(--wp--preset--color--oxide);
+}
+
+.project-image-placeholder {
+    align-items: center;
+    background: var(--wp--preset--color--brown);
+    color: var(--wp--preset--color--bone);
+    display: flex;
+    justify-content: center;
+    min-height: 32rem;
+}
+
+.project-image-placeholder p {
+    font-family: var(--wp--preset--font-family--body);
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    margin: 0;
+    text-transform: uppercase;
+}
