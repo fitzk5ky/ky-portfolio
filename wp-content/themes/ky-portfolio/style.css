@@ -6,12 +6,42 @@ Description: Custom block theme for Ky's portfolio website.
 Version: 1.0.0
 */
 
-/* Site Header */
+/* ==============================
+   Variables
+   ============================== */
+
+:root {
+    /* Layout */
+    --site-padding: 3rem;
+    --mobile-padding: 1.25rem;
+
+    /* Header */
+    --mobile-header-padding: 1rem var(--mobile-padding);
+
+    /* Hero */
+    --mobile-hero-padding: 7rem var(--mobile-padding) 2rem;
+    --mobile-hero-title-size: clamp(3.5rem, 15vw, 6rem);
+    --mobile-hero-description-size: 1rem;
+
+    /* Mobile Selected Work */
+    --mobile-section-padding: 6rem var(--mobile-padding);
+    --mobile-project-title-size: clamp(3rem, 12vw, 5rem);
+    --mobile-project-description-size: 1rem;
+    --mobile-project-image-height: 18rem;
+    --mobile-project-meta-margin: 1rem 0 0;
+    --mobile-project-description-margin: 1.5rem 0 0;
+    --mobile-project-link-margin: 1.5rem 0 3rem;
+}
+
+
+/* ==============================
+   Site Header
+   ============================== */
 
 .site-header {
-    font-size:  1.125rem;
+    font-size: 1.125rem;
     left: 0;
-    padding: 1.5rem 3rem;
+    padding: 1.5rem var(--site-padding);
     position: fixed;
     top: 0;
     width: 100%;
@@ -35,8 +65,8 @@ Version: 1.0.0
 .site-header .wp-block-navigation {
     font-family: var(--wp--preset--font-family--body);
     font-size: 0.875rem;
-    text-transform: uppercase;
     letter-spacing: 0.04em;
+    text-transform: uppercase;
 }
 
 .site-header .wp-block-navigation-item__content {
@@ -49,14 +79,21 @@ Version: 1.0.0
     color: var(--wp--preset--color--oxide);
 }
 
-/* Hero */
+.site-header .wp-block-navigation__container {
+    gap: 2rem;
+}
+
+
+/* ==============================
+   Hero
+   ============================== */
 
 .hero {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     min-height: 100svh;
-    padding: 9rem 3rem 3rem;
+    padding: 9rem var(--site-padding) 3rem;
 }
 
 .hero-status {
@@ -100,10 +137,13 @@ Version: 1.0.0
     text-transform: uppercase;
 }
 
-/* Selected Work */
+
+/* ==============================
+   Selected Work
+   ============================== */
 
 .selected-work {
-    padding: 10rem 3rem;
+    padding: 5rem var(--site-padding);
 }
 
 .section-label {
@@ -129,17 +169,22 @@ Version: 1.0.0
     font-family: var(--wp--preset--font-family--display);
     font-size: clamp(3.5rem, 5vw, 5.5rem);
     font-weight: 400;
-    line-height: 0.9;
     letter-spacing: -0.01em;
+    line-height: 0.9;
     margin: 0;
+}
+
+.project-img {
+    border: 0.8px solid var(--wp--preset--color--oxide);
+    width: 100%;
 }
 
 .project-meta {
     font-family: var(--wp--preset--font-family--body);
     font-size: 0.875rem;
-    text-transform: uppercase;
     letter-spacing: 0.04em;
     margin: 1.5rem 0 0;
+    text-transform: uppercase;
 }
 
 .project-description {
@@ -150,7 +195,7 @@ Version: 1.0.0
 }
 
 .project-link {
-    margin: 2rem 0 5rem;
+    margin: 2rem 0;
 }
 
 .project-link a {
@@ -159,27 +204,227 @@ Version: 1.0.0
     font-size: 0.875rem;
     font-weight: 600;
     letter-spacing: 0.04em;
-    text-transform: uppercase;
     text-decoration: none;
+    text-transform: uppercase;
 }
 
 .project-link a:hover {
     color: var(--wp--preset--color--oxide);
 }
 
-.project-image-placeholder {
-    align-items: center;
-    background: var(--wp--preset--color--brown);
-    color: var(--wp--preset--color--bone);
-    display: flex;
-    justify-content: center;
-    min-height: 32rem;
+/* ==============================
+   About
+   ============================== */
+
+.about {
+    padding: 5rem var(--site-padding);
 }
 
-.project-image-placeholder p {
+.about-item {
+    display: grid;
+    gap: 3rem;
+    grid-template-columns: 12rem 1fr;
+    padding: 3rem 0;
+}
+
+.about-item + .about-item {
+    border-top: 1px solid var(--wp--preset--color--oxide);
+}
+
+.about-item:last-child {
+    border-bottom: 1px solid var(--wp--preset--color--clay);
+}
+
+.about-number {
     font-family: var(--wp--preset--font-family--body);
     font-size: 0.75rem;
-    letter-spacing: 0.08em;
+    font-weight: 600;
+    letter-spacing: 0.06em;
     margin: 0;
     text-transform: uppercase;
+}
+
+.about-text {
+    font-family: var(--wp--preset--font-family--body);
+    font-size: 1.25rem;
+    line-height: 1.5;
+    margin: 0 0 1.5rem;
+    max-width: 42rem;
+}
+
+.about-text:last-child {
+    margin-bottom: 0;
+}
+
+.about-item .about-text {
+    grid-column: 2;
+}
+
+
+/* ==============================
+   Contact
+   ============================== */
+
+.contact {
+    padding: 5rem var(--site-padding);
+}
+
+.contact-title {
+    font-family: var(--wp--preset--font-family--display);
+    font-size: clamp(3.5rem, 7vw, 7rem);
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    line-height: 0.9;
+    margin: 0;
+}
+
+.contact-email {
+    margin: 3rem 0 0;
+}
+
+.contact-email a {
+    color: var(--wp--preset--color--ink);
+    font-family: var(--wp--preset--font-family--body);
+    font-size: 1.125rem;
+    text-decoration: none;
+}
+
+.contact-email a:hover {
+    color: var(--wp--preset--color--oxide);
+}
+
+
+/* ==============================
+   Footer
+   ============================== */
+
+.site-footer {
+    border-top: 1px solid var(--wp--preset--color--clay);
+    padding: 3rem var(--site-padding);
+}
+
+.footer-top {
+    width: 100%;
+}
+
+.footer-brand,
+.footer-copyright,
+.footer-top-link {
+    font-family: var(--wp--preset--font-family--body);
+    margin: 0;
+}
+
+.footer-brand {
+    font-family: var(--wp--preset--font-family--display);
+    font-size: 1.125rem;
+    text-transform: uppercase;
+}
+
+.footer-copyright,
+.footer-top-link {
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.footer-top-link a {
+    color: var(--wp--preset--color--ink);
+    text-decoration: none;
+}
+
+.footer-top-link a:hover {
+    color: var(--wp--preset--color--oxide);
+}
+
+
+/* ==============================
+   Responsive
+   ============================== */
+
+@media (max-width: 782px) {
+
+    /* Header */
+
+    .site-header {
+        padding: var(--mobile-header-padding);
+    }
+
+
+    /* Hero */
+
+    .hero {
+        min-height: 100svh;
+        padding: var(--mobile-hero-padding);
+    }
+
+    .hero-title {
+        font-size: var(--mobile-hero-title-size);
+        line-height: 0.9;
+    }
+
+    .hero-description {
+        font-size: var(--mobile-hero-description-size);
+        line-height: 1.45;
+    }
+
+    .hero-scroll {
+        font-size: 0.7rem;
+    }
+
+
+    /* Selected Work */
+
+    .selected-work {
+        padding: var(--mobile-section-padding);
+    }
+
+    .section-label {
+        margin-bottom: 4rem;
+    }
+
+    .project-number {
+        margin-bottom: 0.75rem;
+    }
+
+    .project-title {
+        font-size: var(--mobile-project-title-size);
+        line-height: 0.9;
+    }
+
+    .project-meta {
+        margin: var(--mobile-project-meta-margin);
+    }
+
+    .project-description {
+        font-size: var(--mobile-project-description-size);
+        line-height: 1.5;
+        margin: var(--mobile-project-description-margin);
+    }
+
+    .project-link {
+        margin: var(--mobile-project-link-margin);
+    }
+
+    .project-image-placeholder {
+        min-height: var(--mobile-project-image-height);
+    }
+}
+
+
+/* Small Mobile */
+
+@media (max-width: 520px) {
+
+    .about-item {
+        gap: 1.5rem;
+        grid-template-columns: 1fr;
+    }
+
+    .about-number {
+        margin-bottom: 0;
+    }
+
+    .about-item .about-text {
+        grid-column: 1;
+    }
 }
